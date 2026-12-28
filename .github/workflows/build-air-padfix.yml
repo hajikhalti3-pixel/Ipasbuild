@@ -12,7 +12,7 @@ permissions:
 jobs:
   padfix:
     if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
-    runs-on: macos-15
+    runs-on: macos-26
     steps:
       - name: Get the newest Air-26.4-fix build from this repo
         env:
